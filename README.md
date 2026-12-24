@@ -1,1 +1,5 @@
-# hoho931025-star.github.io
+# 원더랜드
+
+모바일 게임 원더랜드의 개인정보 처리방침, 계정 삭제 안내, 이용약관입니다.
+
+https://hoho931025-star.github.io/
